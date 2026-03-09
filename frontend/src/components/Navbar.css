@@ -1,0 +1,30 @@
+.navbar{
+  position:absolute;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  box-sizing: border-box;
+}
+
+.logo{
+  color:#e50914;
+  font-size:40px;
+  font-weight:bold;
+}
+
+.nav-right{
+  display:flex;
+  gap:20px;
+}
+
+.signin-btn{
+  background:#e50914;
+  color:white;
+  border:none;
+  padding:8px 16px;
+  border-radius:4px;
+  cursor:pointer;
+}

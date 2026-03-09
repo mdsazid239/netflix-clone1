@@ -1,0 +1,47 @@
+.hero{
+  height:100vh;
+  background-image:url("https://assets.nflxext.com/ffe/siteui/vlv3/9c8b7b6f-3d33-4f5d-8a4f-26c7c0e59101/1e8c1b78-2a5d-45ff-bf75-5c7c2d48b204/IN-en-20240115-popsignuptwoweeks-perspective_alpha_website_large.jpg");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.hero-overlay{
+  text-align:center;
+  background:rgba(0,0,0,0.6);
+  padding:40px;
+  border-radius:10px;
+}
+
+.hero-overlay h1{
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.hero-overlay h3{
+  margin-bottom:20px;
+}
+
+.hero-input{
+  margin-top:20px;
+  display:flex;
+  justify-content:center;
+  gap: 10px;
+}
+
+.hero-input input{
+  padding:15px;
+  width:350px;
+  border:none;
+}
+
+.hero-input button{
+  padding:15px 25px;
+  background:#e50914;
+  color:white;
+  border:none;
+  font-size:18px;
+  cursor:pointer;
+}
